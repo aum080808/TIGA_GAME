@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PianoCare Chatbot | โรงเรียนสอนเปียโน</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="page-shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow">PianoCare Assistant</p>
+      <h1 id="hero-title">แชทบอทตอบลูกค้าสำหรับโรงเรียนสอนเปียโน</h1>
+      <p class="hero-copy">
+        ช่วยตอบคำถามยอดนิยมเรื่องคอร์ส ค่าเรียน ตารางเรียน ทดลองเรียน และการสมัครเรียน
+        พร้อมปุ่มคำถามลัดสำหรับผู้ปกครองและนักเรียนใหม่
+      </p>
+      <div class="hero-cards" aria-label="จุดเด่นของแชทบอท">
+        <article><strong>24/7</strong><span>ตอบได้ทันที</span></article>
+        <article><strong>ไทย</strong><span>รองรับภาษาไทย</span></article>
+        <article><strong>FAQ</strong><span>ข้อมูลโรงเรียนครบ</span></article>
+      </div>
+    </section>
+
+    <section class="chat-widget" aria-label="แชทบอทโรงเรียนสอนเปียโน">
+      <header class="chat-header">
+        <div class="avatar" aria-hidden="true">♪</div>
+        <div>
+          <h2>ครูพิมพ์ ผู้ช่วยโรงเรียนเปียโน</h2>
+          <p>ออนไลน์อยู่ • ตอบคำถามภายในไม่กี่วินาที</p>
+        </div>
+      </header>
+
+      <div id="chatLog" class="chat-log" aria-live="polite"></div>
+
+      <div class="quick-replies" aria-label="คำถามยอดนิยม">
+        <button type="button" data-question="มีคอร์สอะไรบ้าง">คอร์สเรียน</button>
+        <button type="button" data-question="ค่าเรียนเท่าไหร่">ค่าเรียน</button>
+        <button type="button" data-question="ขอทดลองเรียนได้ไหม">ทดลองเรียน</button>
+        <button type="button" data-question="ตารางเรียนมีวันไหนบ้าง">ตารางเรียน</button>
+      </div>
+
+      <form id="chatForm" class="chat-form">
+        <label class="sr-only" for="messageInput">พิมพ์คำถาม</label>
+        <input id="messageInput" type="text" autocomplete="off" placeholder="พิมพ์คำถาม เช่น สมัครเรียนอย่างไร" />
+        <button type="submit">ส่ง</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
